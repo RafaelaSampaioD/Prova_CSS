@@ -1,0 +1,38 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;/*ele me deixar colocar qualquer tamanho agora na caixa*/
+}
+
+body{
+    background-color: rgb(206, 190, 167);
+}
+/*esse é o começo com a imagem*/
+.conteudointerno{
+
+background-image: url(./imagens/BANNER.avif);
+ height: 60vh;
+ background-size: cover;
+ background-position: 60%;
+ margin: 80px;
+ border-radius: 12px;
+ padding: 9em 2em;
+ gap: 1em;
+ text-align: left;
+ font-size: 25px;
+ color:rgb(255, 246, 235);
+ font-family: "Poppins", sans-serif;
+}
+
+/*essas são as caixas dos alimentos*/
+.caixas{
+text-align: center;
+background-color: white;
+margin: 20px;
+padding: 8px;
+border-radius: 1em; width: 18%;
+
+}
